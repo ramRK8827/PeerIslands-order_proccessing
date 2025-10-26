@@ -19,7 +19,5 @@ public class CreateOrderRequest {
 	}
 	public void setItems(List<OrderItem> items) {
 		this.items = items;
-	}
-
-	 
+	}	 
 }
