@@ -1,8 +1,6 @@
 package com.peerIslands.order.processing.entity;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.peerIslands.order.processing.entity.OrderEntity;
-
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;
